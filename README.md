@@ -312,3 +312,30 @@ Dota 2, its heroes, items, artwork and logos are trademarks and copyrighted work
 <div align="center">
 <sub>Made for the Dota 2 community · Patch 7.42a</sub>
 </div>
+
+## ❤️ Support This Project
+
+If you find this project useful, please consider supporting its continued development.
+
+### 💰 Cryptocurrency Donations
+
+You can support this project using USDT:
+
+| Network | Cryptocurrency | Wallet Address |
+|---|---|---|
+| TRON (TRC-20) | USDT | `TQTg6FQaV76rBvVmccnGA2h1jHqmxxfjNP` |
+| Ethereum (ERC-20) | USDT | `0xa0abf0c6e07bf2d9749d89d037d74220908321c4` |
+
+**Important:** Please ensure you select the correct network when sending donations. Sending funds through an unsupported network may result in permanent loss.
+
+### ⭐ Other Ways to Support
+
+- ⭐ Give this repository a Star.
+- 🔀 Share this project with other developers.
+- 🐛 Report bugs and suggest improvements.
+- 🤝 Contribute code through Pull Requests.
+- 📢 Help spread the word about this project.
+
+**Thank you for supporting open-source development!**
+
+Your generosity makes a difference. ❤️
