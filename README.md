@@ -270,19 +270,6 @@ The only thing that needs internet is opening links on the **Sources** page.
 ---
 
 ## FAQ
-
-<details>
-<summary><b>Is it safe? Windows says "Windows protected your PC".</b></summary>
-
-Windows shows that message for any app that isn't digitally signed. Click **More info → Run anyway**. You only need to do this once.
-</details>
-
-<details>
-<summary><b>Do I need to install anything?</b></summary>
-
-No. It's a single `.exe` file. You don't need an installer, a runtime, an account or internet.
-</details>
-
 <details>
 <summary><b>Which patch is the data from?</b></summary>
 
